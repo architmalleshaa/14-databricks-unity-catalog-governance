@@ -1,0 +1,45 @@
+{
+  "project": "Governed Databricks Lakehouse with Unity Catalog",
+  "status": "planned",
+  "created": "2026-10-08",
+  "claims": {
+    "Unity_Catalog": {
+      "status": "planned",
+      "requirements": [
+        "actual catalog, schema and table assets created",
+        "grants tested with distinct principals",
+        "lineage evidence exported"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "Databricks": {
+      "status": "planned",
+      "requirements": [
+        "source assets run in a real workspace",
+        "job or run output saved"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "Delta_Lake": {
+      "status": "planned",
+      "requirements": [
+        "Delta tables created",
+        "incremental load tested",
+        "history evidence saved"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    },
+    "governance": {
+      "status": "planned",
+      "requirements": [
+        "ownership and least-privilege model documented",
+        "access-denied and access-granted tests recorded"
+      ],
+      "evidence_paths": [],
+      "measured_results": []
+    }
+  }
+}
