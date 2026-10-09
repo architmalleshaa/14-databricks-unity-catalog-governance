@@ -3,9 +3,10 @@ import pathlib, unittest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 class GovernanceAssetTests(unittest.TestCase):
-    def test_bundle_has_no_secrets_and_uses_single_user_mode(self):
+    def test_bundle_has_no_secrets_and_uses_serverless_compute(self):
         text = (ROOT / "databricks.yml").read_text() + (ROOT / "resources/jobs.yml").read_text()
-        self.assertIn("data_security_mode: SINGLE_USER", text)
+        self.assertNotIn("job_clusters:", text)
+        self.assertNotIn("new_cluster:", text)
         self.assertNotRegex(text.lower(), r"(token|password|client_secret):\s*[^$\s]")
 
     def test_catalog_schema_table_and_incremental_merge_exist(self):

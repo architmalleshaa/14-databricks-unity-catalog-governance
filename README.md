@@ -11,7 +11,7 @@ Implement a bounded Delta Lake pipeline in a real Databricks workspace and gover
 
 ## Delivered
 
-- Databricks CLI 1.20.0 and environment-neutral bundle configuration
+- Databricks CLI 1.20.0 and Free Edition-compatible serverless bundle configuration
 - Catalog, schema and Delta table setup
 - Least-privilege grants and negative access tests
 - Lineage or exported metadata evidence
@@ -28,7 +28,7 @@ Implement a bounded Delta Lake pipeline in a real Databricks workspace and gover
 
 Run `make validate` or `make evidence`. Workspace execution will move these claims to `verified_live` after account authentication; it does not erase the implemented and locally tested evidence.
 
-Deployment readiness was checked on 2026-10-09. Databricks CLI 1.20.0 and Azure CLI 2.91.0 are installed, but there is no saved Databricks profile, workspace URL, or Azure subscription. The redacted result is saved at `evidence/cloud_deployment_readiness.json`.
+Deployment readiness was checked on 2026-10-09. Databricks CLI 1.20.0 and Azure CLI 2.91.0 are installed. The bundle uses a serverless notebook job because Free Edition does not support classic compute. A saved Databricks profile and workspace URL are still required before deployment. The redacted result is saved at `evidence/cloud_deployment_readiness.json`.
 
 ## Delivery method
 
