@@ -28,6 +28,8 @@ Implement a bounded Delta Lake pipeline in a real Databricks workspace and gover
 
 Run `make validate` or `make evidence`. Workspace execution will move these claims to `verified_live` after account authentication; it does not erase the implemented and locally tested evidence.
 
+Deployment readiness was checked on 2026-10-09. Databricks CLI 1.20.0 and Azure CLI 2.91.0 are installed, but there is no saved Databricks profile, workspace URL, or Azure subscription. The redacted result is saved at `evidence/cloud_deployment_readiness.json`.
+
 ## Delivery method
 
 The project uses a prioritized backlog, sprint goals, acceptance criteria,

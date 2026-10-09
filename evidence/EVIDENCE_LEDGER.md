@@ -12,4 +12,5 @@ Implementation and local tests are recorded independently from authenticated wor
 ## Review log
 
 - 2026-10-08: Project scaffold created.
+- 2026-10-09: CLI readiness verified; live deployment remains blocked because no Databricks workspace/profile or Azure subscription is connected. See `cloud_deployment_readiness.json`.
 - 2026-10-08: Bundle, notebook, Delta and governance assets passed three local tests; no live workspace claim recorded.

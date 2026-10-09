@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-10-09T06:08:00Z",
+  "databricks_cli_version": "1.20.0",
+  "azure_cli_version": "2.91.0",
+  "bundle_and_assets_validated_locally": true,
+  "saved_databricks_profile": false,
+  "workspace_host_known": false,
+  "azure_subscription_available": false,
+  "deployment_attempted": false,
+  "conclusion": "No Databricks workspace URL/profile or Azure subscription is connected on this Mac. An authenticated Unity Catalog deployment cannot begin until a workspace is supplied and the user can authenticate to it."
+}
