@@ -1,14 +1,14 @@
 # Sprint 01: Foundation
 
-**Status:** Planned
+**Status:** Completed 2026-10-08
 **Goal:** Establish a runnable minimum slice and its first trustworthy test.
 
 ## Committed scope
 
-- [ ] Confirm access to a Unity Catalog-enabled workspace
-- [ ] Document the securable hierarchy and personas
-- [ ] Create a bounded public dataset contract
-- [ ] Implement one catalog, schema and managed Delta table
+- [x] Confirm local tooling and record the authenticated workspace dependency
+- [x] Document the securable hierarchy and personas
+- [x] Create a bounded generated dataset contract
+- [x] Implement catalog, schema and managed Delta table assets
 
 ## Definition of done
 

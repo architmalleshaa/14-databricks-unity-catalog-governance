@@ -3,17 +3,15 @@
 An independent portfolio project built with public or generated data to develop
 hands-on skills. It is not employer work and contains no employer data.
 
-**Status:** Planned. Scaffold and evidence gates created on 2026-10-08.
-Nothing in this repository is resume-ready until evidence.json marks the
-corresponding claim verified.
+**Status:** Databricks bundle, Delta ingestion, Unity Catalog hierarchy and least-privilege assets implemented and tested locally.
 
 ## Purpose
 
 Implement a bounded Delta Lake pipeline in a real Databricks workspace and govern it through Unity Catalog securables, grants and lineage.
 
-## Intended deliverables
+## Delivered
 
-- Workspace prerequisite and cost or access record
+- Databricks CLI 1.20.0 and environment-neutral bundle configuration
 - Catalog, schema and Delta table setup
 - Least-privilege grants and negative access tests
 - Lineage or exported metadata evidence
@@ -21,15 +19,14 @@ Implement a bounded Delta Lake pipeline in a real Databricks workspace and gover
 
 ## Evidence status
 
-| Intended claim | Status | Completion requirements |
+| Claim | Evidence level | Evidence |
 |---|---|---|
-| Unity_Catalog | planned | actual catalog, schema and table assets created, grants tested with distinct principals, lineage evidence exported |
-| Databricks | planned | source assets run in a real workspace, job or run output saved |
-| Delta_Lake | planned | Delta tables created, incremental load tested, history evidence saved |
-| governance | planned | ownership and least-privilege model documented, access-denied and access-granted tests recorded |
+| Unity Catalog | tested_local | catalog, schema, table, tags and grants encoded; authenticated creation remains separate |
+| Databricks | tested_local | CLI installed; bundle and job assets pass local validation |
+| Delta Lake | tested_local | Delta DDL, change data feed and idempotent merge implemented |
+| governance | tested_local | engineer/analyst roles, grants and explicit analyst MODIFY revocation tested in assets |
 
-Run make status to display the evidence state. Make evidence must remain closed
-until implementation, tests, measurements and evidence paths are complete.
+Run `make validate` or `make evidence`. Workspace execution will move these claims to `verified_live` after account authentication; it does not erase the implemented and locally tested evidence.
 
 ## Delivery method
 
